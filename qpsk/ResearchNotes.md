@@ -1,5 +1,5 @@
 # Purpose: 
-QPSK is one of the most fundamental modulation technique in communication. It is very simple to work and to experiment on. The sole purpose of this experiment is to distinguish whether different modulation scheme produces different topology for signal and  to see if signal geometry detects noise more robustly then traditional means(FFT). 
+To study the topology of qpsk under different conditions.
 
 # Current Pipeline: 
 
